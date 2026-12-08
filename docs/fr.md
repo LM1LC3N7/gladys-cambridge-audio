@@ -126,3 +126,5 @@ votre réseau local.
 - Pas encore de préréglages (presets), de radio, d'égaliseur, de balance, de
   luminosité de l'afficheur ni de répétition / aléatoire.
 - Jamais testé avec un vrai appareil : les réponses réelles peuvent différer.
+
+Cambridge Audio et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.

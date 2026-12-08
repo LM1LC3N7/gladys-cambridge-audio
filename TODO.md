@@ -256,6 +256,7 @@ up to date at the end of every milestone.
   browses); the websocket is always asked on port 80 (as aiostreammagic),
   whatever port the service announces.
 - One zone, `ZONE1`, as aiostreammagic.
+- 2026-12-08 — Logo: not found; https://www.cambridgeaudio.com answers 403 to automated reads, so neither logo nor legal entity could be read. Holder: 'their respective owner'.
 
 ## Next patch
 

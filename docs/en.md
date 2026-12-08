@@ -121,3 +121,5 @@ network.
 - No presets, radio, equalizer, balance, display brightness, repeat or
   shuffle yet.
 - Never tested with a real device: the real answers may differ.
+
+Cambridge Audio and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

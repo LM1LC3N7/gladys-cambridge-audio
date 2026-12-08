@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice added (Cambridge Audio and its logo, unofficial integration)
+
 ## [0.1.4] - 2026-11-24
 
 ### Changed

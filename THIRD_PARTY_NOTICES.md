@@ -56,3 +56,5 @@ the websocket library of the Gladys integration SDK. Its license is shipped in
 The structure of the app, the `/data` store and the handler wiring follow
 integrations of the same author, under the Apache License 2.0 of this
 repository.
+
+Cambridge Audio and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.
